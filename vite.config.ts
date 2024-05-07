@@ -1,6 +1,7 @@
 import { createSvgIconsPlugin } from 'vite-plugin-svg-icons'
 import { loadEnv } from 'vite'
-import eslintPlugin from 'vite-plugin-eslint'
+
+import eslintPlugin from 'vite-plugin-eslint' // 引入eslint插件
 import type { UserConfig, ConfigEnv } from 'vite'
 import vue from '@vitejs/plugin-vue'
 // 如果编辑器提示 path 模块找不到，需要安装一下 @types/node --> npm i @types/node -D
