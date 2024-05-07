@@ -1,6 +1,5 @@
 import { createSvgIconsPlugin } from 'vite-plugin-svg-icons'
 import { loadEnv } from 'vite'
-// @ts-ignore
 import eslintPlugin from 'vite-plugin-eslint'
 import type { UserConfig, ConfigEnv } from 'vite'
 import vue from '@vitejs/plugin-vue'
@@ -8,7 +7,7 @@ import vue from '@vitejs/plugin-vue'
 import { resolve } from 'path'
 
 // https://vitejs.dev/config/
-export default ({ command, mode }: ConfigEnv): UserConfig => {
+export default ({ mode }: ConfigEnv): UserConfig => {
   const { VITE_BASE_URL, VITE_BASE_API } = loadEnv(mode, process.cwd())
 
   return {

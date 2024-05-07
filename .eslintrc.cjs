@@ -33,6 +33,7 @@ module.exports = {
     ],
     // 这里时配置规则的,自己看情况配置
     "rules": {
+        "multi-word-component-names": "off",
         'semi': ['warn', 'never'],           // 禁止尾部使用分号
         'no-console': 'warn',                // 禁止出现console
         'no-debugger': 'warn',               // 禁止出现debugger

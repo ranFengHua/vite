@@ -13,12 +13,12 @@ import {
     {
       path: '/dataAll',
       name: 'dataAll',
-      component: () => import('../views/DataAll.vue') // 懒加载组件
+      component: () => import('../views/dataAll.vue') // 懒加载组件
     },
     {
       path: '/login',
       name: 'login',
-      component: () => import('@/views/Login.vue') // 懒加载组件
+      component: () => import('@/views/login.vue') // 懒加载组件
     }
   ]
   
