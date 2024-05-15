@@ -1,5 +1,5 @@
 //在global.module.scss中引入variables.scss
-@import './variables.scss';
+@import './variables';
 
 //并暴露出variables.scss里的变量
 :export {

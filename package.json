@@ -8,11 +8,10 @@
     "dev-prod": "vite --mode production",
     "dev-test": "vite --mode test",
     "build": "vue-tsc && vite build",
-    "build:prod": "cross-env NODE_ENV=production BASE_ENV=production webpack -c build/webpack.prod.js",
-    "build:test": "cross-env NODE_ENV=test BASE_ENV=test webpack -c build/webpack.test.js",
     "preview": "vite preview",
     "lint": "npx eslint",
-    "prepare": "husky install"
+    "prepare": "husky install",
+    "lint:css": "stylelint **/*.{vue,css,sass,scss} --fix"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
@@ -27,8 +26,7 @@
     ],
     "*.vue": [
       "eslint --fix",
-      "prettier --write",
-      "stylelint --fix"
+      "prettier --write"
     ],
     "*.{vue,css,scss,postcss,less}": [
       "stylelint --fix",
@@ -63,12 +61,19 @@
     "globals": "^15.1.0",
     "husky": "^8.0.0",
     "lint-staged": "^15.2.2",
+    "postcss": "^8.4.38",
+    "postcss-html": "^1.7.0",
     "prettier": "^3.2.5",
     "sass": "^1.76.0",
+    "stylelint": "^16.5.0",
+    "stylelint-config-recommended-vue": "^1.5.0",
+    "stylelint-config-standard": "^36.0.0",
+    "stylelint-config-standard-scss": "^13.1.0",
     "typescript": "^5.2.2",
     "typescript-eslint": "^7.8.0",
     "vite": "^5.2.0",
     "vite-plugin-eslint": "^1.8.1",
+    "vite-plugin-stylelint": "^5.3.1",
     "vue-tsc": "^2.0.6"
   }
 }

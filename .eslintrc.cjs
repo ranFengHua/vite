@@ -34,6 +34,7 @@ module.exports = {
         "vue"
     ],
     "rules": {
+        "scss/double-slash-comment-whitespace-inside":"off",
         "@typescript-eslint/no-unused-vars": "off",
         "vue/multi-word-component-names":"off",
         "@typescript-eslint/ban-types": [
