@@ -9,7 +9,7 @@
     "dev-test": "vite --mode test",
     "build": "vue-tsc && vite build",
     "preview": "vite preview",
-    "lint": "npx eslint",
+    "lint": "npx eslint  --fix ./",
     "prepare": "husky install",
     "lint:css": "stylelint **/*.{vue,css,sass,scss} --fix"
   },

@@ -1,5 +1,4 @@
 import { createApp } from 'vue'
-import 'virtual:svg-icons-register'
 // 挂载Element Plus
 import ElementPlus from 'element-plus'
 //一定要记得引入element的css样式！！！
@@ -10,12 +9,5 @@ import router from './router/index'
 // 挂载pinia
 import pinia from './store'
 import './assets/common.scss'
-import svgIcon from './components/svgIcon/index.vue'
 
-
-createApp(App)
-.component('svgIcon', svgIcon)
-.use(router)
-.use(pinia)
-.use(ElementPlus)
-.mount('#app')
+createApp(App).use(router).use(pinia).use(ElementPlus).mount('#app')

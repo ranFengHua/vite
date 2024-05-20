@@ -33,7 +33,7 @@ export default ({ mode }: ConfigEnv): UserConfig => {
     resolve: {
       alias: {
         //设置'@'指向'src'目录
-        '@': resolve(__dirname, 'src')
+        '@': resolve(__dirname, 'src/')
       }
     },
     server: {
