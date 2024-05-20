@@ -3,7 +3,7 @@
     <main>
       <header>
         <img src="./images/wb2.png" alt="" />
-        <span>医疗器械全流程追溯体系驾驶舱</span>
+        <span>组件中枢驾驶舱</span>
       </header>
       <el-row :gutter="24" class="main">
         <el-col :span="7" class="left">

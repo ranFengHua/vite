@@ -3,6 +3,7 @@ import { createApp } from 'vue'
 import ElementPlus from 'element-plus'
 //一定要记得引入element的css样式！！！
 import 'element-plus/dist/index.css'
+import '@/assets/flexible'
 import App from './App.vue'
 // 挂载路由
 import router from './router/index'

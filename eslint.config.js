@@ -10,7 +10,6 @@ export default [
   ...pluginVue.configs['flat/essential'],
   {
     rules: {
-      'vue/no-reserved-component-names': 'off',
       'scss/double-slash-comment-whitespace-inside': 'off',
       'vue/multi-word-component-names': 'off',
       '@typescript-eslint/ban-types': [
