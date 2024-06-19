@@ -5,7 +5,7 @@ module.exports={
             propList: ['*'],
             includes: [],
             exclude: function (file) {
-                return file.indexOf('index') === -1;
+                return false;
               }//判断哪个文件需要px转换rem
           }
     },

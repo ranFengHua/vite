@@ -4,12 +4,8 @@ import { createRouter, createWebHashHistory, RouteRecordRaw } from 'vue-router'
 const routes: Array<RouteRecordRaw> = [
   {
     path: '/',
-    redirect: '/dapin'
-  },
-  {
-    path: '/dapin',
-    name: 'dapin',
-    component: () => import('@/views/index/chart.vue') // 懒加载组件
+    name: 'large-screen',
+    component: () => import('@/views/index/chart-index.vue') // 懒加载组件
   }
 ]
 

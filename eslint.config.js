@@ -10,6 +10,9 @@ export default [
   ...pluginVue.configs['flat/essential'],
   {
     rules: {
+      '@typescript-eslint/no-explicit-any': 'off',
+      'no-debugger': 'off',
+      'no-undef': 'off',
       'scss/double-slash-comment-whitespace-inside': 'off',
       'vue/multi-word-component-names': 'off',
       '@typescript-eslint/ban-types': [

@@ -1,12 +1,13 @@
 import { createSvgIconsPlugin } from 'vite-plugin-svg-icons'
 import { loadEnv } from 'vite'
-
 import eslintPlugin from 'vite-plugin-eslint' // 引入eslint插件
 import type { UserConfig, ConfigEnv } from 'vite'
 import vue from '@vitejs/plugin-vue'
 // 如果编辑器提示 path 模块找不到，需要安装一下 @types/node --> npm i @types/node -D
 import { resolve } from 'path'
-
+import AutoImport from 'unplugin-auto-import/vite'
+import Components from 'unplugin-vue-components/vite'
+import { ElementPlusResolver } from 'unplugin-vue-components/resolvers'
 // https://vitejs.dev/config/
 export default ({ mode }: ConfigEnv): UserConfig => {
   const { VITE_BASE_URL, VITE_BASE_API } = loadEnv(mode, process.cwd())
@@ -16,7 +17,7 @@ export default ({ mode }: ConfigEnv): UserConfig => {
     plugins: [
       vue(),
       // 配置vite在运行的时候自动检测eslint规范
-      eslintPlugin({
+      (eslintPlugin as any)({
         include: ['src/**/*.ts', 'src/**/*.js', 'src/**/*.vue', 'src/*.ts', 'src/*.js', 'src/*.vue']
       }),
       createSvgIconsPlugin({
@@ -28,6 +29,12 @@ export default ({ mode }: ConfigEnv): UserConfig => {
         inject: 'body-last',
         // 自定义的 DOM 元素 ID
         customDomId: '__svg__icons__dom__'
+      }),
+      AutoImport({
+        resolvers: [ElementPlusResolver()]
+      }),
+      Components({
+        resolvers: [ElementPlusResolver()]
       })
     ],
     resolve: {
